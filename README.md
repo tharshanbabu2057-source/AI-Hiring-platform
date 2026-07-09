@@ -42,10 +42,15 @@ File Upload
 ## Environment Variables
 
 DB_HOST=
+
 DB_USER=
+
 DB_PASSWORD=
+
 JWT_SECRET=
+
 EMAIL_USER=
+
 EMAIL_PASS=
 
 ## Future Improvements
