@@ -38,13 +38,6 @@ File Upload
 - Multer
 - pdf-parse
 
-## Screenshots
-
-...
-
-## Installation
-
-...
 
 ## Environment Variables
 
